@@ -1,0 +1,6 @@
+# Never commit signing keys
+*.pem
+*.p12
+*.jks
+*.keystore
+keystore-password.txt
