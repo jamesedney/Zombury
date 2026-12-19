@@ -1,14 +1,14 @@
 {
  "format": 1,
- "version": 3,
- "version_name": "1.1.1",
- "pack": "zombury-1.1.1.pck",
- "size": 149488,
- "sha256": "d7a816b7f7a5cdd9198647a1ff722d893a2128b8443c4a5030e16c4f11186e04",
- "signature": "RtXKh98Dz5YRUNCCLYTxAB0P829S/KFdtoKUWXDZQiXVamzrL994IUXzfTkUK2ANsmJnScbIBDIFlgaVN7eCgi8bJTNqmEPM2cC566zagaE7Prlsecv1VhtflqN818IyK8EiNKN+MP5fpU2pTjo9VfuFifCh1gfLGKWGUemRcGNW8oVI5n3G404cylDNTXq8gGo3KJ3gZTxc/uV/Ewanp0Bg/Ghcq7x0OMh5zOTjHwpAjkmQ3yjmDIHsUhz4DTp8CLzGmIuuuNWKI/uT2G9ahWF35mwUxP/BlIVX4dkTMODI4Qubo2eyF41ALToTk1pbY42mZhNCShwuTFDOFVZHMft7hKoyvYANkg/iQFnSScxc7+mqrznBQNQX0w/KqohCFB+4nWp4ml4gukjkY2fRcQn7dLKQPdjHMvv6z2V7ALVJTL2sLmu6OLciC9jdL4vRLvZnUzgr3Sqwrj9McKLmvVEL21ANo+9Crm1XamVZs1oFBq4CTEHp0v1hie97rnQ6",
+ "version": 4,
+ "version_name": "1.1.2",
+ "pack": "zombury-1.1.2.pck",
+ "size": 366256,
+ "sha256": "9399a02a05a4f8e48f52f536c0f9edc4bf9e8384b7c34c80aa3c4111a36ee5e5",
+ "signature": "Ubq111uCOLqQ2SYrIlh5scXKZN2CqUuHM/s1FhzHhpWMd4NPm644sKgZEGJuXKYb+A2cKkLkLZNpp5cWHafNWod+XW0dt7DHtoOFu5B3vmdXf2WxJX3joo6Sll5rz/JI6r4mAjtKpeK8o9lluWDUHuQaVNzIvTW05atAelLdtrCFzQiBcUlAK4wyJcVMbeV2mqNucceeKwFHtWhFRXsf/2PTj1NNodl30wRjFQaUEXyEwRXjNfG41udWL+j7UtUuHDdkUYBzbr0KQlqRAunAPEyzq99K44h2tiFxLPeqj3BAkHOb1K96smrvEKT/tuHyztT8aPA9iXnMn40WhCdmy6uN/PWtp7JsFiC4JcsS0wbOL3Ok80M6Pf+i25UIBeP2GU0uwVZAXbGCdJjDeGre13FFwzzJdEFS41HS+6LdxVck+wviOu2Zy2Or5vK9n6WeKlBYSly5EfLuIt1hiX6ddBwsq0Ba2xRPwwSf6HI4eNfrPfPIgSMByRXbwtQfNshZ",
  "min_app": 1,
- "notes": "App renamed to Zombury (new APK); Title screen shows the version number",
- "published": "2026-12-19T21:19:18Z",
+ "notes": "Fire and jump buttons moved slightly right and only respond to taps inside their circles; Removed 38 trees and a tree card standing in the river by North Bank",
+ "published": "2026-12-19T21:37:10Z",
  "files": [
   "res://game/hud.gd",
   "res://game/hud.gd.remap",
@@ -18,6 +18,13 @@
   "res://game/main.gd.remap",
   "res://game/pad.gd",
   "res://game/pad.gd.remap",
+  "res://shore/cache/town19_8.res",
+  "res://shore/cache/town20_8.res",
+  "res://shore/cache/town20_9.res",
+  "res://shore/cache/town21_8.res",
+  "res://shore/cache/town21_9.res",
+  "res://shore/cache/town22_8.res",
+  "res://shore/cache/town22_9.res",
   "res://updater/version.json"
  ]
 }

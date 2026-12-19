@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 (2026-12-19)
+
+- Fire and jump buttons moved slightly right and only respond to taps inside their circles
+- Removed 38 trees and a tree card standing in the river by North Bank
+
 ## 1.1.1 (2026-12-19)
 
 - App renamed to Zombury (new APK)
