@@ -26,14 +26,20 @@ python3 tools/publish_update.py --repo . \
   --godot /path/to/Godot_v4.7.2-stable \
   --key /safe/place/update-signing-key.pem \
   --base-assets /path/to/unzipped-apk/assets \
-  --files changed.json --notes "What changed"
-git add updates && git commit -m "Update N" && git push
+  --files changed.json --version-name 1.2.0 --notes "First change; Second change"
+git add -A && git commit -m "Release 1.2.0" && git tag v1.2.0 && git push --follow-tags
 ```
 
 `changed.json` maps `res://` paths to files on disk. It must list **every**
 file that differs from the APK players installed, not only the latest
 changes, because players go straight from whatever they have to the newest
 pack.
+
+## Versions
+
+Releases use MAJOR.MINOR.PATCH numbers: PATCH for fixes, MINOR for new
+features, MAJOR for big changes. Each release is tagged (`v1.1.1`) and listed
+in [CHANGELOG.md](CHANGELOG.md). The game shows the version on its title screen.
 
 ## Keys
 

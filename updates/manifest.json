@@ -1,13 +1,14 @@
 {
  "format": 1,
- "version": 2,
- "pack": "zombury-2.pck",
- "size": 148948,
- "sha256": "b45539b7d6acc2c7b3663c0c00f517e772e77c78e4f7f74a2b18bde1ad51a88e",
- "signature": "oUIst23lTbfWsGDDKIlQ+v68x6N06HHrqGvQsIVlvyXgJ0BrVuYeNHbf6DbvbL/ho9VWFMk1uPfr+TlEmJlEgLAV/M9wnR6Kj2K+iAItRr9PMRgYbIfqLP7soEmXNmup8AvOwujnNBcCkzdgRnsfPUNt8kR1mV8YTrkm+ANUQOvClTz5v6fVclg4i3uaAROv63pxChFJJvoANWkEPrUZNU49rP9rQyCHsaDAY7UZxCY8cqsgUJyZTrQaL3yYQYYiU+D2VwUtHMxIEr3RNus8EtTMjsZiu92tEXK1bfdWfmi/HmHb7sMxS0BrmxfZi9xFei/PvJsxcZR5n83LLOZClDObRPM15ernEXK3WmeWKtPVbTDKxbjmmPt8+Qg4NYp/srOGXa34EYVkWmKDEwvY08cJjpehxnCoQzatzKzqTcZKjeA+vehxAc4QFJ7aPzyyt+kuF3HCnI1R+ByLvXkaPwAXa91YHRemGMRas6dMOB5uiSHc4kaWKH1DpnRRoXQD",
+ "version": 3,
+ "version_name": "1.1.1",
+ "pack": "zombury-1.1.1.pck",
+ "size": 149488,
+ "sha256": "d7a816b7f7a5cdd9198647a1ff722d893a2128b8443c4a5030e16c4f11186e04",
+ "signature": "RtXKh98Dz5YRUNCCLYTxAB0P829S/KFdtoKUWXDZQiXVamzrL994IUXzfTkUK2ANsmJnScbIBDIFlgaVN7eCgi8bJTNqmEPM2cC566zagaE7Prlsecv1VhtflqN818IyK8EiNKN+MP5fpU2pTjo9VfuFifCh1gfLGKWGUemRcGNW8oVI5n3G404cylDNTXq8gGo3KJ3gZTxc/uV/Ewanp0Bg/Ghcq7x0OMh5zOTjHwpAjkmQ3yjmDIHsUhz4DTp8CLzGmIuuuNWKI/uT2G9ahWF35mwUxP/BlIVX4dkTMODI4Qubo2eyF41ALToTk1pbY42mZhNCShwuTFDOFVZHMft7hKoyvYANkg/iQFnSScxc7+mqrznBQNQX0w/KqohCFB+4nWp4ml4gukjkY2fRcQn7dLKQPdjHMvv6z2V7ALVJTL2sLmu6OLciC9jdL4vRLvZnUzgr3Sqwrj9McKLmvVEL21ANo+9Crm1XamVZs1oFBq4CTEHp0v1hie97rnQ6",
  "min_app": 1,
- "notes": "Story zombies attack between fights, running by default, jump button",
- "published": "2026-12-19T21:05:02Z",
+ "notes": "App renamed to Zombury (new APK); Title screen shows the version number",
+ "published": "2026-12-19T21:19:18Z",
  "files": [
   "res://game/hud.gd",
   "res://game/hud.gd.remap",
@@ -16,6 +17,7 @@
   "res://game/main.gd",
   "res://game/main.gd.remap",
   "res://game/pad.gd",
-  "res://game/pad.gd.remap"
+  "res://game/pad.gd.remap",
+  "res://updater/version.json"
  ]
 }
