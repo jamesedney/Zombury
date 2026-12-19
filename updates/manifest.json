@@ -1,15 +1,21 @@
 {
  "format": 1,
- "version": 1,
- "pack": "zombury-1.pck",
- "size": 47956,
- "sha256": "aad5b350e8c9a1f16eca8c55fe74be06080d2ec1adf5bc6d9dee140cfad207c9",
- "signature": "bunwGieODtzXHt8pX+xvo8lxrEwHcyDtMYl0q2Lq8ogJUs82ywu9hgvmSUlgH5vsF8fbA9P5A7L5i6mqJEOqstlSEUXWsxFMhqo83YEMKWAfs6ZO9LUoz5Cpc6wiKJ6pbzRkEVfMjMttkUgdK6hvWTvGK8JGqMakxsyTy2At7YVw9IFvropNxyeMuinxF4F+wvHzhH0fuVUrFYOFCt53icNeUZtdQI7VtUkp4KmEGW20reJb4HK4uSj0gG3Yx6hoHHz/AI+RCAoVIjO6fH5zeJE++uOCvYyqyWKDmVYFjmPOx4FaS2I7B/hFyQWk/25gRzNaAUA1vgcXLCWMfe29oCyHygdvve5TasaMMeuSKgGbMKp/230pVy/dl3mDgICqUdwWqVAbVM9XNlXsAA0SIc2I/E8FS8xyvgt8wYSyWEgb+ufPtCQ12dGHvH8D3eGHMgzrPJot3u9Vf0Eo3MfmkFqRoqfOTxWzzSbPSS+vyC3VGwSpp2SaXahIm7cdf0Ky",
+ "version": 2,
+ "pack": "zombury-2.pck",
+ "size": 148948,
+ "sha256": "b45539b7d6acc2c7b3663c0c00f517e772e77c78e4f7f74a2b18bde1ad51a88e",
+ "signature": "oUIst23lTbfWsGDDKIlQ+v68x6N06HHrqGvQsIVlvyXgJ0BrVuYeNHbf6DbvbL/ho9VWFMk1uPfr+TlEmJlEgLAV/M9wnR6Kj2K+iAItRr9PMRgYbIfqLP7soEmXNmup8AvOwujnNBcCkzdgRnsfPUNt8kR1mV8YTrkm+ANUQOvClTz5v6fVclg4i3uaAROv63pxChFJJvoANWkEPrUZNU49rP9rQyCHsaDAY7UZxCY8cqsgUJyZTrQaL3yYQYYiU+D2VwUtHMxIEr3RNus8EtTMjsZiu92tEXK1bfdWfmi/HmHb7sMxS0BrmxfZi9xFei/PvJsxcZR5n83LLOZClDObRPM15ernEXK3WmeWKtPVbTDKxbjmmPt8+Qg4NYp/srOGXa34EYVkWmKDEwvY08cJjpehxnCoQzatzKzqTcZKjeA+vehxAc4QFJ7aPzyyt+kuF3HCnI1R+ByLvXkaPwAXa91YHRemGMRas6dMOB5uiSHc4kaWKH1DpnRRoXQD",
  "min_app": 1,
- "notes": "Test update: version label on the title screen",
- "published": "2026-12-19T20:20:04Z",
+ "notes": "Story zombies attack between fights, running by default, jump button",
+ "published": "2026-12-19T21:05:02Z",
  "files": [
   "res://game/hud.gd",
-  "res://game/hud.gd.remap"
+  "res://game/hud.gd.remap",
+  "res://game/last_orders.gd",
+  "res://game/last_orders.gd.remap",
+  "res://game/main.gd",
+  "res://game/main.gd.remap",
+  "res://game/pad.gd",
+  "res://game/pad.gd.remap"
  ]
 }
