@@ -2,10 +2,8 @@
 
 ## 1.2.0 (2026-12-19)
 
-- Story mode: more zombies between fights, including from ahead of you
-- they arrive even if you stand still and chase you for longer, with more fast ones later in the night
-- Horrorsons: choose your swap gun at Val's counter
-- the Swap button switches between it and the gun in your hand
+- Story mode: more zombies between fights, including from ahead of you. They arrive even if you stand still, chase you for longer, and more of them are fast later in the night
+- Horrorsons: choose your swap gun at Val's counter. The Swap button switches between it and the gun in your hand
 
 ## 1.1.2 (2026-12-19)
 
