@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 (2026-12-20)
+
+- deployment keys
+
 ## 1.2.0 (2026-12-19)
 
 - Story mode: more zombies between fights, including from ahead of you. They arrive even if you stand still, chase you for longer, and more of them are fast later in the night
