@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5.2 (2026-12-20)
+
+- Fire sits lower with Jump above it on the right. Tap and release Jump to leap, or swipe across it to aim. Fire still responds as soon as you press it.
+- In Free Roam, tap the street name for the map and bus routes. Board bus appears when you reach a stop.
+- In Endless, tap the round number to check your challenge. Progress appears briefly when it changes.
+- The slimmer health and ammo displays leave more of the street in view. Tap the weapon name to swap, hold it for your kit, or tap the ammo count to reload.
+
 ## 1.5.1 (2026-12-20)
 
 - Carry two ranged weapons plus the emergency hammer. At Horrorsons, choose which weapon to drop when both slots are full. Cancelling costs nothing.
