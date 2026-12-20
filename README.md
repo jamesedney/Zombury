@@ -21,6 +21,10 @@ Packs can change art, shaders, scripts and scenes. Engine or Android changes
 
 ## Publishing an update
 
+Updates are normally published automatically by the **Publish update** workflow
+in the private project repo, which signs them with a key held in GitHub's
+encrypted secrets. The steps below are the manual fallback.
+
 ```
 python3 tools/publish_update.py --repo . \
   --godot /path/to/Godot_v4.7.2-stable \
