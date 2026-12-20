@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.0 (2026-12-20)
+
+- Zombies wind up, swing and follow through. Step aside before contact to dodge a swipe or a charge.
+- Silas lowers his shoulder as he charges. Headshots follow moving heads, and enemies react differently to hits on the shoulder, body and legs.
+- Wet roads, lit windows and weathered timber carry the Square’s dusk lighting out to the waterfront. Nearby shots briefly light the street and the infected.
+- The hammer stays holstered until the last shot finishes. Hammer swings and crossbow bolts no longer light up the street.
+
 ## 1.3.1 (2026-12-20)
 
 - When you go down in Endless or Last Orders, you see the zombie that landed the final hit.
