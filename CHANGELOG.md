@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 (2026-12-20)
+
+- Hits now show where they came from and how much health you lost. Heavy blows sound different and your aim stays steady.
+- In round 5, Silas gets a clear first charge. Listen for the horn and step sideways.
+- Endless brings faster groups and a chance of fog, a power cut or a horde in round 3.
+- After round 1, kills earn 20 points plus 15 for a headshot. Ammo pickups refill one weapon at a time.
+
 ## 1.2.4 (2026-12-20)
 
 - The Kestrel now uses the original leather gloves and a lower two-handed grip in play and at the till
