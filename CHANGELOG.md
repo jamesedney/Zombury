@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.3 (2026-12-20)
+
+- New Kestrel and Gannet artwork in play and at the till
+- Watch the Gannet string draw back and the bolt slide into place as you reload
+- Switch tabs at Horrorsons without losing your weapon selection
+- Check your remaining points before paying and read Val’s job before accepting
+
 ## 1.2.2 (2026-12-20)
 
 - Added the Marsh Warden pump-action shotgun with a walnut finish, moving pump and ejecting shells
