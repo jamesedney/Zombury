@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.3 (2026-12-20)
+
+- Hunts Farm Close now has more distinctive houses, dormers and bungalows. The paired garages sit back between the houses at the bend.
+- Walk up the cleared drives and across the grass by the flats. The map, walking routes and cover now match the rebuilt street.
+- Fire, Jump and Kit sit farther right on touchscreens, at the same heights as before.
+
 ## 1.5.2 (2026-12-20)
 
 - Fire sits lower with Jump above it on the right. Tap and release Jump to leap, or swipe across it to aim. Fire still responds as soon as you press it.
