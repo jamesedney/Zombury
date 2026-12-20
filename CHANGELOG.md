@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5.0 (2026-12-20)
+
+- Clear Endless rounds 5, 10, 15 and 20 to unlock new starting gear for the Harrier. Choose your gear in the Logbook.
+- Earn 24 finishes across seven ranged weapons and the hammer in Endless. Preview them in Weapon Mastery and equip them in any mode.
+- The hammer has a new leather glove and a smoother swing. Drawing it or running out of ammo no longer triggers a swing.
+- Checkpoints are better protected if a save fails, and long sessions run more smoothly on mobile.
+
 ## 1.4.0 (2026-12-20)
 
 - Zombies wind up, swing and follow through. Step aside before contact to dodge a swipe or a charge.
