@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1 (2026-12-20)
+
+- When you go down in Endless or Last Orders, you see the zombie that landed the final hit.
+- Silas, Pearl, Mick and Leanne each follow through with their own attack.
+- Tap to skip the fall. Reduced Motion keeps the camera still.
+
 ## 1.3.0 (2026-12-20)
 
 - Hits now show where they came from and how much health you lost. Heavy blows sound different and your aim stays steady.
