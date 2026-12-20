@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.2 (2026-12-20)
+
+- Added the Marsh Warden pump-action shotgun with a walnut finish, moving pump and ejecting shells
+- Redesigned the Horrorsons till with matching weapon previews, including the revolver and crossbow
+- Choose which weapon to replace before buying
+
 ## 1.2.1 (2026-12-20)
 
 - deployment keys
