@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.1 (2026-12-20)
+
+- Carry two ranged weapons plus the emergency hammer. At Horrorsons, choose which weapon to drop when both slots are full. Cancelling costs nothing.
+- Dropped weapons go back on sale at full price and keep their level and attachments for that run. The starter Harrier costs 300 points to buy back.
+- Tap the weapon name to switch guns or hold it to open your kit. Tap the ammo count to reload.
+- Returning to a save with more than two guns? Choose which two to keep before you resume.
+- The main menu, loading screens, pause menu, Logbook and results have a new look.
+
 ## 1.5.0 (2026-12-20)
 
 - Clear Endless rounds 5, 10, 15 and 20 to unlock new starting gear for the Harrier. Choose your gear in the Logbook.
