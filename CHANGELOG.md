@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.4 (2026-12-20)
+
+- The Kestrel now uses the original leather gloves and a lower two-handed grip in play and at the till
+- Both weapons have sharper detail and darker finishes to match the original kit
+- The Gannet sits lower and keeps its bow clear of the touch controls as you reload
+
 ## 1.2.3 (2026-12-20)
 
 - New Kestrel and Gannet artwork in play and at the till
