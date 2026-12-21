@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.4 (2026-12-21)
+
+- Alf, Val, Jo and Kit have new seated models, gestures and replies on the Z6. Len reacts to whoever made it aboard.
+- Rescue Alf at The King’s Dead and listen for his bell during the fight outside Horrorsons.
+- A well-placed leg shot can interrupt a regular zombie. Hits on armour, clothing and the head now sound different.
+
 ## 1.5.3 (2026-12-20)
 
 - Hunts Farm Close now has more distinctive houses, dormers and bungalows. The paired garages sit back between the houses at the bend.
