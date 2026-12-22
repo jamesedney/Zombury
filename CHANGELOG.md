@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.1 (2026-12-22)
+
+- The real butcher's on East Street, with a shop you can see into
+- 87 East Street and the garden walls around it
+- 8 to 10 High Street has its tall roof and black boards
+
 ## 1.6.0 (2026-12-22)
 
 - The old village is closer to the real one. Cottages have clay tile roofs and painted walls, and The King’s Dead has a slimmer turret and gabled dormers.
