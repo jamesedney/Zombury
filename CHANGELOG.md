@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.2 (2026-12-22)
+
+- The pub garden at The King’s Dead is rebuilt to be closer to the real one, with fairy lights, climbing plants and the king on the wall
+- You can fight in it. There are three ways in, fence boards stop bullets and you can shoot through the lattice
+- Beer garden is now on the Free Roam map
+
 ## 1.6.1 (2026-12-22)
 
 - The real butcher's on East Street, with a shop you can see into
