@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.7.0 (2026-12-22)
+
+- The backs of the houses are closed off with fences, hedges, walls and gates. You and the zombies keep to roads, paths and front gardens
+- The corner of East Street and Mell Road is rebuilt from the real one
+- Undead hens in the corner garden. In Endless they come over the fence at you
+- The game runs faster, uses less memory and loads its pictures more quickly
+- Settings has a new Show frame rate switch
+- Puddles and windows no longer show a sunset at night
+- Dropping in from the map faces you along the road
+- The first game after this update takes longer to load, just once
+
 ## 1.6.2 (2026-12-22)
 
 - The pub garden at The King’s Dead is rebuilt to be closer to the real one, with fairy lights, climbing plants and the king on the wall
