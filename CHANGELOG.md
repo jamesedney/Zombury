@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.0 (2026-12-22)
+
+- The old village is closer to the real one. Cottages have clay tile roofs and painted walls, and The King’s Dead has a slimmer turret and gabled dormers.
+- Look for the carved Zombury sign on West Street and the duck pond in the grounds of the Hall. The pond is on the map, and zombies have to go round it too.
+- Trees are fuller, paintwork and kerbs look weathered, and wet roads have softer reflections.
+- Endless now comes first on the main menu. The story is hidden for now and your story saves are kept.
+
 ## 1.5.4 (2026-12-21)
 
 - Alf, Val, Jo and Kit have new seated models, gestures and replies on the Z6. Len reacts to whoever made it aboard.
