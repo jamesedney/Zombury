@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.8.0 (2026-12-23)
+
+- Surprises in Endless from round 2: somebody to rescue off a car roof, a stand to hold in the pub garden or at the butcher's, or loose hens
+- The Headmaster, the Vicar and the Lollipop Lady have turned up, each with a trick of their own
+- Zombies climb out of the graves in the churchyard and the cemetery
+- Eight new badges in the Logbook
+- New headstones, trees, hedges and garden shrubs
+- New signs and shop fronts round the village
+- The first game after this update takes longer to load, just once
+
 ## 1.7.0 (2026-12-22)
 
 - The backs of the houses are closed off with fences, hedges, walls and gates. You and the zombies keep to roads, paths and front gardens
