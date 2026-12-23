@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.9.0 (2026-12-23)
+
+- Win back the village in Endless: drop half a round in one street, clear the round, and its lights come on and you keep its perk
+- An ice-cream van in Endless and Free Roam. Follow the chimes
+- Thirty garden gnomes have been stolen and hidden round the village. Finding them unlocks new gun finishes
+- Deliveries across the village for Alf, Val, Jo and Kit
+- One tap buys at Horrorsons
+- Eight new badges in the Logbook
+- The first game after this update takes longer to load, just once
+
 ## 1.8.0 (2026-12-23)
 
 - Surprises in Endless from round 2: somebody to rescue off a car roof, a stand to hold in the pub garden or at the butcher's, or loose hens
