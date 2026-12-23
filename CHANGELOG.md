@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.1 (2026-12-23)
+
+- Fences, sheds and barn doors have proper wooden boards
+- New stonework at the foot of the church tower
+- The views out of the pub, Horrorsons, the garage, the pharmacy and the Hall now match the street outside
+
 ## 1.9.0 (2026-12-23)
 
 - Win back the village in Endless: drop half a round in one street, clear the round, and its lights come on and you keep its perk
