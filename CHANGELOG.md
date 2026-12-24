@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.10.0 (2026-12-24)
+
+- Win back Zombury, one street at a time
+- Follow the route from The Square to Val at Horrorsons and on to East Street
+- Earn more points for taking the fight to new streets in Endless
+- Each kill from inside a defence area takes two seconds off the clock
+- Clear the crowd and reach each survivor before the round ends
+- Watch for the sidestep warning when a zombie charges
+- Deadingham’s Buses is back on the Z6, at the stops and on the route screen
+
 ## 1.9.2 (2026-12-24)
 
 - Moonlit nights, with stars, mist and silver light on the wet roads
