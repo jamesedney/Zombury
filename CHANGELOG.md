@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.2 (2026-12-24)
+
+- Moonlit nights, with stars, mist and silver light on the wet roads
+- Gunfights have proper flash, smoke, blood, sparks and bullet holes
+- A burning car lights up most streets
+- Rain falls in the street itself and zombies throw long shadows
+- Sunset is easier to see into, with light streaming down the road
+
 ## 1.9.1 (2026-12-23)
 
 - Fences, sheds and barn doors have proper wooden boards
